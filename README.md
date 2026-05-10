@@ -24,14 +24,31 @@
 
 Внесение изменений в файл README.md в ветке master
 
+![git6](report/5.png)
+
 Внесение изменений в файл README.md в ветке new
+
+![git6](report/6.png)
 
 Состояние репозитория перед слиянием
 
+![git6](report/7.png)
+
 Слияние
+
+![git6](report/8.png)
+
+![git6](report/9.png)
+
+![git6](report/10.png)
+
+![git6](report/11.png)
+
+![git6](report/12.png)
 
 Финальное состояние
 
+![git6](report/13.png)
 
 
 
